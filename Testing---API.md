@@ -78,3 +78,9 @@ to the root of our test class. Then, the test itself would look something like:
         assertThat(response.getBody().getFoo()).isEqualTo(expected.getFoo());
     }
 ```
+
+## Running Tests
+
+### Run All
+
+To run all tests, run `./mvnw test -P localit` with docker containers up for redis and postgres (through docker-compose file in parent).
