@@ -9,6 +9,7 @@ General guidelines for tests are:
 - custom behaviour
 - test the whole application, not just one layer
 - try to avoid mocking as much as possible
+- __when something breaks, write a test for it!__
 
 ## Writing Tests
 
