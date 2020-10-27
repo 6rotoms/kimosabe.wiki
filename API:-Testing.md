@@ -39,9 +39,10 @@ public class MyNewTest extends AbstractIntegrationTest { // 1
 ```
 
 1. extend `AbstractIntegrationTest`. This does the following:
-- sets the JUnit extension to SpringExtension, which allows autowiring
-- starts an instance of the api on a random port
-- clear the database after each __@Test__, not test class
+
+    - sets the JUnit extension to SpringExtension, which allows autowiring
+    - starts an instance of the api on a random port
+    - clear the database after each __@Test__, not test class
 2. set the baseUrl with the randomServerPort provided by the AbstractIntegrationTest.
 3. DisplayName naming convention should describe situation and expected outcome
 4. function name does not matter, but ideally should follow situation_expected format for easy debugging
