@@ -47,7 +47,7 @@ public class MyNewTest extends AbstractIntegrationTest { // 1
 3. DisplayName naming convention should describe situation and expected outcome
 4. function name does not matter, but ideally should follow situation_expected format for easy debugging
 5. use restTemplate to make Kimosabe API call
-6. check that intended side effects are performed
+6. check that intended side effects are performed. It would be preferable to use [assertJ](https://assertj.github.io/doc/#assertj-core-assertions-guide).
 
 ### Checking that the DB was updated
 
