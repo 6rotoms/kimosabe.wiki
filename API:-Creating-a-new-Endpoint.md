@@ -51,7 +51,7 @@ public class AuthController {
 4. Use `@Autowired` to inject dependencies into our controller. Most of the time this will be the service classes.
 5. Sets the HTTP method and the path the endpoint responds to (/auth/register, POST).
 6. Sets the return code assuming that nothing goes wrong.
-7. `@RequestBody` specifies that the endpoint is expecting a JSON object, and @Valid checks that all of the requirements specified in the RegistrationDetailsRequestBody are satisfied, otherwise a RuntimeException is thrown.
+7. `@RequestBody` specifies that the endpoint is expecting an object. The request itself should contain a JSON object, which is then converted to an object (in this case RegistrationDetailsRequestBody) automatically. `@Valid` checks that all of the requirements specified in the RegistrationDetailsRequestBody are satisfied, otherwise a RuntimeException is thrown.
 
 ### Error Handling
 
