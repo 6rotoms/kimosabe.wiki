@@ -1,5 +1,3 @@
-# Creating a new Endpoint
-
 ## Overview
 
 To set up a new endpoint, a new method in a controller class must be created.
