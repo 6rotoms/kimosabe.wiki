@@ -11,8 +11,8 @@ A model object defines a table in SQL.
 @Table(name = "verification_codes") // 2
 @NoArgsConstructor @Getter @Setter
 public class VerificationCode {
-    @Id // 3
-    @Column(name = "verification_code") // 4
+    @Id
+    @Column(name = "verification_code")
     private String verificationCode;
 
     @ManyToOne(fetch = FetchType.EAGER) @JoinColumn(name="user_id", referencedColumnName = "id") // 5
@@ -20,11 +20,9 @@ public class VerificationCode {
 }
 ```
 
-1.
-2.
-3.
-4.
-5.
+1. The @Entity annotation marks this class as an object that can be used by JPA, and can be searched for in a repository
+2. The @Table annotation specifies the name of the table. If this was not set, the table name would default to the class name.
+3. The @ManyToOne marks the class as many verification codes could have one user. The fetch type eager results in
 
 ## Using JpaRepository
 
