@@ -1,6 +1,11 @@
 ## Overview
 
-To set up a new endpoint, a new method in a controller class must be created.
+To set up a new endpoint, first a design must be decided upon and the spec must be updated. 
+Afterwards a new method in a controller class must be created.
+
+### Updating the docs
+
+Before development begins on the API for a new endpoint, create a pull request in the docs [here](https://github.com/6rotoms/kimosabe-docs). Once the PR is approved, coding can begin on the endpoint.
 
 ### Format
 
@@ -67,4 +72,11 @@ Error handling of a request is done through throwing a RuntimeException, having 
 
 1. Sets what exception should be caught by this function
 2. Sets the HTTP response code that is returned
-3. ExceptionResponse is a custom Object that is used to return more details about why the error occurred.
+3. ExceptionResponse is a custom Object that is used to return more details about why the error occurred. The required fields for this custom class are: 
+    ```java
+        private String message;
+        private List<String> errors;
+        private int status;
+    ```
+    The message is the top error reason, which should accurately describe the reason the API is failing, such as "fields are not valid".
+    The list of errors are an optional field that provides more specific reasons why the API would fail, or if there are multiple reasons why the API failed. An example would be "field 'age' expected int, but received string". Finally, the status is simply the HTTP response that is expected from the user.
